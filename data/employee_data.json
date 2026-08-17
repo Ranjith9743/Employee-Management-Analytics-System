@@ -1,0 +1,46 @@
+[
+    {
+        "employee_id": "E001",
+        "name": "Ravi Kumar",
+        "age": 24,
+        "department": "IT",
+        "designation": "Python Developer",
+        "salary": 65000.0,
+        "email": "ravi@example.com",
+        "phone": "9876543210",
+        "joining_date": "2026-01-15"
+    },
+    {
+        "employee_id": "E002",
+        "name": "Anita Sharma",
+        "age": 26,
+        "department": "HR",
+        "designation": "HR Executive",
+        "salary": 55000.0,
+        "email": "anita@example.com",
+        "phone": "9876543211",
+        "joining_date": "2026-02-10"
+    },
+    {
+        "employee_id": "E003",
+        "name": "Kiran Rao",
+        "age": 28,
+        "department": "Finance",
+        "designation": "Financial Analyst",
+        "salary": 85000.0,
+        "email": "kiran@example.com",
+        "phone": "9876543212",
+        "joining_date": "2025-11-20"
+    },
+    {
+        "employee_id": "E004",
+        "name": "Meena Patel",
+        "age": 30,
+        "department": "IT",
+        "designation": "Cloud Engineer",
+        "salary": 120000.0,
+        "email": "meena@example.com",
+        "phone": "9876543213",
+        "joining_date": "2025-09-01"
+    }
+]

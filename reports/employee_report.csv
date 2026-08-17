@@ -1,0 +1,5 @@
+employee_id,name,age,department,designation,salary,email,phone,joining_date
+E001,Ravi Kumar,24,IT,Python Developer,65000.0,ravi@example.com,9876543210,2026-01-15
+E002,Anita Sharma,26,HR,HR Executive,55000.0,anita@example.com,9876543211,2026-02-10
+E003,Kiran Rao,28,Finance,Financial Analyst,85000.0,kiran@example.com,9876543212,2025-11-20
+E004,Meena Patel,30,IT,Cloud Engineer,120000.0,meena@example.com,9876543213,2025-09-01
